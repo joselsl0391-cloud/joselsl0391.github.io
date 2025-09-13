@@ -172,7 +172,7 @@ footer{background:rgba(0,0,0,0.7);padding:3rem 2rem;text-align:center;border-top
 /* Noticias con iframes */
 #noticias .noticia iframe {
   width: 100%;
-  height: 200px; /* ajusta la altura como quieras */
+  height: auto; /* ajusta la altura como quieras */
   border-radius: 10px;
   margin-bottom: 1rem;
   background: #fff;
@@ -182,7 +182,7 @@ footer{background:rgba(0,0,0,0.7);padding:3rem 2rem;text-align:center;border-top
 #noticias .noticia iframe,
 #noticias .noticia img {
   width: 100%;
-  height: 200px;
+  height: auto;
   border-radius: 10px;
   margin-bottom: 1rem;
   object-fit: cover;
